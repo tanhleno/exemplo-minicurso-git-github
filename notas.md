@@ -38,3 +38,12 @@ Primeiro configurar nome de usuário e email.
 git config user.name "<seu nome>"
 git config user.email "<seu email>"
 ```
+
+### Duas formas de reverter um commit
+
+`git revert <codigo do commit>`
+Obs. Você pode usar `HEAD` para se referir ao último commit.
+
+`Undo Last Commit`
+Apaga o ultimo commit do repositório.
+
