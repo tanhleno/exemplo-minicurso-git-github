@@ -38,9 +38,3 @@ Primeiro configurar nome de usuário e email.
 git config user.name "<seu nome>"
 git config user.email "<seu email>"
 ```
-
-##### Pelo VS Code
-
-##### Pelo terminal
-
-`git commit -m "<mensagem>"`
