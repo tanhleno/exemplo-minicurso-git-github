@@ -50,3 +50,7 @@ Apaga o ultimo commit do repositório.
 ### Branchs
 
 Ramificações são importantes para trabalhar em equipe.
+
+### Merge
+
+Serve para unir alterações em diferentes ramificações.
