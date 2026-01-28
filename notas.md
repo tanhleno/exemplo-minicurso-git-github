@@ -47,3 +47,6 @@ Obs. Você pode usar `HEAD` para se referir ao último commit.
 `Undo Last Commit`
 Apaga o ultimo commit do repositório.
 
+### Branchs
+
+Ramificações são importantes para trabalhar em equipe.
