@@ -53,4 +53,4 @@ Ramificações são importantes para trabalhar em equipe.
 
 ### Merge
 
-Vai ser adicionado em breve.
+Serve para unir alterações em diferentes ramificações.
